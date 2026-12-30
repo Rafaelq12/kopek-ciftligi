@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Köpek Çiftliği</title>
-<meta name="description" content="Kendi köpek çiftliğini kur: köpeklerini besle, büyüt, eğit ve yarıştır. Yakında Google Play'de.">
+<meta name="description" content="Kendi köpek çiftliğini kur: köpeklerini besle, büyüt, eğit ve yarıştır. Yakında Google Play ve App Store'da.">
 <meta name="theme-color" content="#0c2521">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Köpek Çiftliği">
@@ -15,13 +15,17 @@
 <link rel="icon" href="a/simge.png">
 <link rel="apple-touch-icon" href="a/simge-180.png">
 <link rel="preload" href="a/manrope.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil.css?2">
 </head>
 <body>
 
-<header class="giris" id="basa">
+<div class="serit" id="basa"><b>Android testçileri aranıyor.</b> <a href="#test">Nasıl katılırım?</a></div>
+<div class="chrome" hidden><p><b>Önce Chrome'a geç.</b> Şu an bir uygulamanın içindesin, burada Google hesabına giremeyebilirsin.</p><a class="dugme" href="?katil">Chrome'da aç</a></div>
+
+<header class="giris">
   <video class="arka" autoplay muted loop playsinline poster="a/kosu.webp" aria-hidden="true"><source src="a/kosu.mp4" type="video/mp4"></video>
   <nav aria-label="Sayfa">
+    <a href="#test">Teste katıl</a>
     <a href="#irklar">Irklar</a>
     <a href="#gun">Çiftlikte bir gün</a>
     <a href="#soy">Soy ağacı</a>
@@ -32,11 +36,30 @@
   </div>
   <div class="alt">
     <p class="slogan">Köyün kenarında bir bahçe, birkaç kulübe ve seni kapıda karşılayan köpekler.</p>
-    <a class="dugme magaza" href="#sorular">Yakında Google Play'de</a>
+    <div class="cagri"><a class="dugme magaza" href="#test">Android testine katıl</a><p>Yakında Google Play ve App Store'da</p></div>
   </div>
 </header>
 
 <main>
+<section class="test" id="test">
+  <div class="ic">
+    <h2>Android testine üç adımda katıl</h2>
+    <p class="on">Google, yeni bir oyunu herkese açmadan önce en az 12 kişinin 14 gün denemesini istiyor. Bu yüzden oyun mağazada aramayla çıkmaz, üç kısa adım gerekiyor. Katılmak ücretsiz.</p>
+    <div class="chrome" hidden><p><b>Önce Chrome'a geç.</b> Şu an bir uygulamanın içindesin, burada Google hesabına giremeyebilirsin. Chrome'da hesabın büyük ihtimalle zaten açık.</p><a class="dugme" href="?katil">Chrome'da aç</a></div>
+    <ol>
+      <li><h3>Gruba katıl</h3><p>Telefonundaki Google Play hesabınla oturum aç, üstteki “Gruba katıl” düğmesine bas.</p><a class="dugme" data-link="grup" target="_blank" rel="noopener">Grubu aç</a></li>
+      <li><h3>Test kullanıcısı ol</h3><p>Açılan sayfada “Test kullanıcısı ol” düğmesine bas.</p><a class="dugme" data-link="test" target="_blank" rel="noopener">Test sayfası</a></li>
+      <li><h3>İndir ve oyna</h3><p>Birkaç dakika bekle, sonra oyunu Google Play'den indir.</p><a class="dugme" data-link="play" target="_blank" rel="noopener">Google Play</a></li>
+    </ol>
+    <p class="bekle" hidden>Şimdilik ilk adımı yap, gruba katıl. Google testi onaylayınca 2. ve 3. adımın düğmeleri burada açılacak.</p>
+    <p class="onemli"><b>En önemlisi:</b> Üç adımda da telefonundaki Google Play'de kullandığın hesabı seç. Oyunu en az 14 gün silme ve arada aç, oyunun herkese açılması buna bağlı.</p>
+    <details><summary>Bağlantı “bulunamadı” diyor</summary><p>Önce gruba katıldığından emin ol. Tarayıcıda başka bir Google hesabı açık olabilir. Gruba katıldığın hesaba geç, birkaç dakika bekleyip sayfayı yenile.</p></details>
+    <details><summary>“Gruba katıl” düğmesi yok</summary><p>Sağ üstten Google hesabınla oturum aç, sonra grup sayfasını yeniden aç. Düğme üstte, grup adının yanında çıkar.</p></details>
+    <details><summary>iPhone'um var, katılabilir miyim?</summary><p>Test yalnız Android'de. iPhone için oyun yakında App Store'da.</p></details>
+    <details><summary>Bir hata buldum, nereye yazayım?</summary><p>Google Play'deki geri bildirim kutusuna ya da <a href="mailto:kissakutusu.app@gmail.com?subject=K%C3%B6pek%20%C3%87iftli%C4%9Fi%20test">kissakutusu.app@gmail.com</a> adresine yaz.</p></details>
+  </div>
+</section>
+
 <section class="irklar" id="irklar">
   <div class="ic">
     <div class="irk-yazi">
@@ -116,7 +139,7 @@
 <section class="sorular" id="sorular">
   <div class="ic">
     <h2>Sorular</h2>
-    <details open><summary>Ne zaman çıkıyor?</summary><p>Oyun şu an deneme aşamasında. Önce Android'de, Google Play'de açılacak. iPhone sonra.</p></details>
+    <details open><summary>Ne zaman çıkıyor?</summary><p>Oyun şu an deneme aşamasında, <a href="#test">teste sen de katılabilirsin</a>. Yakında Google Play ve App Store'da.</p></details>
     <details><summary>Ücretli mi?</summary><p>İndirmesi ve oynaması ücretsiz. İsteyen için oyun içinde satın alma var.</p></details>
     <details><summary>İnternet gerekir mi?</summary><p>Kendi çiftliğin için gerekmez. Öteki oyuncularla alışveriş yaptığın açık pazar internet ister.</p></details>
     <details><summary>Kaç yaş için?</summary><p>13 yaş ve üstü. Köpekler hastalanabilir, yaşlanabilir ve ölebilir.</p></details>
@@ -136,6 +159,6 @@
   </ul>
 </footer>
 
-<script src="oyun.js"></script>
+<script src="oyun.js?2"></script>
 </body>
 </html>
