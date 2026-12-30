@@ -8,7 +8,7 @@ if (MAGAZA) for (const a of document.querySelectorAll(".magaza")) {
 
 // Android testi. Google testi onaylayınca TEST_ACIK'ı true yap: 2. ve 3. adım açılır.
 const TEST_ACIK = false;
-const GRUP_ACIK = false;    // test grubu kurulunca true
+const GRUP_ACIK = true;    // test grubu kurulunca true
 const LINK = {
   grup: "https://groups.google.com/g/kopek-ciftligi-testciler/about",
   test: "https://play.google.com/apps/testing/com.kopekciftligi.oyun",
